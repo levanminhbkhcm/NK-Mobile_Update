@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "appId": "vn.nkautomation.ahp.mobile.debug",
-  "version": "1.0.8",
-  "versionCode": 9,
-  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.8/NK-MOBILE-Debug-1.0.8.apk",
-  "sha256": "8b5ad61124199d74a7eff04e1e7532270e8de4475e22f57fa9d9db99c6d67ff3",
-  "sizeBytes": 51191908,
-  "releaseNotes": "Đăng nhập bằng tài khoản AHP Online qua máy chủ Internet cài sẵn. Sử dụng được qua 4G và Wi-Fi bên ngoài, không cần cấu hình SQL hay kết nối USB."
+  "version": "1.0.9",
+  "versionCode": 10,
+  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.9/NK-MOBILE-Debug-1.0.9.apk",
+  "sha256": "e72d8e0caeb28ce134fbecbe01e527edc2f627ed8b18bf19690cceaa1eccc36f",
+  "sizeBytes": 51519590,
+  "releaseNotes": "Thay logo NK bằng logo AHP tại màn hình đăng nhập, tổng quan và biểu tượng ứng dụng."
 }
