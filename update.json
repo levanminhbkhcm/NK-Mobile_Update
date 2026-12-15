@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "appId": "vn.nkautomation.ahp.mobile.debug",
-  "version": "1.0.9",
-  "versionCode": 10,
-  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.9/NK-MOBILE-Debug-1.0.9.apk",
-  "sha256": "e72d8e0caeb28ce134fbecbe01e527edc2f627ed8b18bf19690cceaa1eccc36f",
-  "sizeBytes": 51519590,
-  "releaseNotes": "Thay logo NK bằng logo AHP tại màn hình đăng nhập, tổng quan và biểu tượng ứng dụng."
+  "version": "1.0.10",
+  "versionCode": 11,
+  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.10/NK-MOBILE-Debug-1.0.10.apk",
+  "sha256": "85ab04cdc56e84148a9bfbcc3dd947433f7a0a540d3d5a97d15f35a0c2768c91",
+  "sizeBytes": 51605606,
+  "releaseNotes": "Tổng quan có doanh thu trong ngày và mở được báo cáo từ từng ô.\nBáo cáo doanh thu theo mã quy trình, có thể mở từng mã để xem số lượng và đơn giá.\nXuất hóa chất theo bể, bấm OK để lưu chung một phiếu.\nCập nhật gateway 1.0.10 để xem doanh thu và xuất nhiều hóa chất trong một phiếu."
 }
