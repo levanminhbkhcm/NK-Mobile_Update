@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "appId": "vn.nkautomation.ahp.mobile.debug",
-  "version": "1.0.10",
-  "versionCode": 11,
-  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.10/NK-MOBILE-Debug-1.0.10.apk",
-  "sha256": "85ab04cdc56e84148a9bfbcc3dd947433f7a0a540d3d5a97d15f35a0c2768c91",
-  "sizeBytes": 51605606,
-  "releaseNotes": "Tổng quan có doanh thu trong ngày và mở được báo cáo từ từng ô.\nBáo cáo doanh thu theo mã quy trình, có thể mở từng mã để xem số lượng và đơn giá.\nXuất hóa chất theo bể, bấm OK để lưu chung một phiếu.\nCập nhật gateway 1.0.10 để xem doanh thu và xuất nhiều hóa chất trong một phiếu."
+  "version": "1.0.11",
+  "versionCode": 12,
+  "downloadUrl": "https://github.com/levanminhbkhcm/NK-Mobile_Update/releases/download/nk-mobile-debug-v1.0.11/NK-MOBILE-Debug-1.0.11.apk",
+  "sha256": "b0a068aeccf882489a1615a54e53c08b7438d7236133a7a22f2117c94a22778f",
+  "sizeBytes": 51658854,
+  "releaseNotes": "Hiển thị doanh thu ở Tổng quan và Báo cáo. Khi gateway chưa có API doanh thu, app đọc trực tiếp từ AHPDB theo quyền Báo cáo doanh thu của tài khoản AHP.\nThiết lập một lần tại Báo cáo doanh thu → Thiết lập kết nối doanh thu bằng tài khoản SQL giới hạn do quản trị viên AHP cấp."
 }
